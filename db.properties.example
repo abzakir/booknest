@@ -1,0 +1,10 @@
+# BookNest database connection - copy this file to db.properties and edit the values.
+# DBConnection reads db.properties from the folder you run the app in (the BookNest folder).
+db.url=jdbc:mysql://localhost:3306/booknest
+db.user=booknest
+db.password=booknest123
+
+# Optional: a private MySQL server folder (unzipped MySQL) that the app starts by itself
+# when nothing answers on the port. Not needed when MySQL is installed as a Windows service.
+#db.server.home=C:/Users/YOU/BookNestDB/server
+#db.server.config=C:/Users/YOU/BookNestDB/my.ini

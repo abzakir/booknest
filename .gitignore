@@ -1,0 +1,6 @@
+target/
+exports/
+*.iml
+.idea/
+# personal viva notes, not part of the project
+docs/BookNest-Viva-Guide.html

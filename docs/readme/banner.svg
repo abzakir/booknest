@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="BookNest: a bookshelf of books labelled GRASP, GoF, UML, JavaFX and MySQL slides in beside the title, with a small nest and egg on the shelf">
+  <title>BookNest</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1730"/>
+      <stop offset=".55" stop-color="#10203f"/>
+      <stop offset="1" stop-color="#0c3a44"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".28" cy=".78" r=".55">
+      <stop offset="0" stop-color="#35cdb9" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#35cdb9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity=".05"/>
+    </pattern>
+  </defs>
+  <style>
+    .b { animation: rise .9s cubic-bezier(.2,.9,.25,1.15) both; transform-box: fill-box; transform-origin: 50% 100%; }
+    .chip { animation: fade .6s ease-out both; }
+    .egg { animation: wobble 2.8s ease-in-out 1.6s infinite; transform-box: fill-box; transform-origin: 50% 100%; }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes rise { from { transform: translateY(90px); opacity: 0; } to { transform: none; opacity: 1; } }
+    @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes wobble { 0%, 100% { transform: rotate(0deg); } 10% { transform: rotate(-9deg); } 20% { transform: rotate(7deg); } 30% { transform: rotate(-4deg); } 40% { transform: rotate(0deg); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .b, .chip, .egg, .caret { animation: none; } }
+    text { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .mono { font-family: "Cascadia Code", Consolas, "SF Mono", Menlo, monospace; }
+    .spine { font-weight: 700; font-size: 15px; letter-spacing: .08em; fill: #0b1730; fill-opacity: .78; }
+  </style>
+
+  <rect width="1280" height="420" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="22" fill="url(#dots)"/>
+  <rect width="1280" height="420" rx="22" fill="url(#glow)"/>
+
+  <!-- bookshelf -->
+  <g>
+    <g class="b" style="animation-delay:.05s"><rect x="92" y="150" width="46" height="196" rx="5" fill="#35cdb9"/><rect x="92" y="172" width="46" height="6" fill="#0b1730" fill-opacity=".18"/><rect x="92" y="316" width="46" height="6" fill="#0b1730" fill-opacity=".18"/><text class="spine" transform="translate(121 300) rotate(-90)">GRASP</text></g>
+    <g class="b" style="animation-delay:.15s"><rect x="142" y="186" width="38" height="160" rx="5" fill="#f2b34b"/><rect x="142" y="204" width="38" height="5" fill="#0b1730" fill-opacity=".18"/><text class="spine" transform="translate(166 296) rotate(-90)">GoF</text></g>
+    <g class="b" style="animation-delay:.25s"><rect x="184" y="132" width="50" height="214" rx="5" fill="#6fa8ff"/><rect x="184" y="154" width="50" height="6" fill="#0b1730" fill-opacity=".18"/><rect x="184" y="318" width="50" height="6" fill="#0b1730" fill-opacity=".18"/><text class="spine" transform="translate(215 292) rotate(-90)">UML</text></g>
+    <g class="b" style="animation-delay:.35s"><rect x="238" y="168" width="44" height="178" rx="5" fill="#ef7d6d"/><rect x="238" y="188" width="44" height="5" fill="#0b1730" fill-opacity=".18"/><text class="spine" transform="translate(265 310) rotate(-90)">JavaFX</text></g>
+    <g class="b" style="animation-delay:.45s"><rect x="286" y="146" width="42" height="200" rx="5" fill="#a99cff"/><rect x="286" y="166" width="42" height="5" fill="#0b1730" fill-opacity=".18"/><rect x="286" y="320" width="42" height="5" fill="#0b1730" fill-opacity=".18"/><text class="spine" transform="translate(312 306) rotate(-90)">MySQL</text></g>
+    <g class="b" style="animation-delay:.55s"><rect x="332" y="196" width="34" height="150" rx="5" fill="#e8d3a5"/><rect x="332" y="214" width="34" height="5" fill="#0b1730" fill-opacity=".18"/></g>
+    <g class="b" style="animation-delay:.65s"><rect x="378" y="176" width="40" height="170" rx="5" fill="#7fe0d2" transform="rotate(-13 418 346)"/></g>
+    <!-- nest with an egg -->
+    <g class="b" style="animation-delay:.85s">
+      <ellipse class="egg" cx="462" cy="318" rx="15" ry="19" fill="#f4efe6"/>
+      <path d="M432 322 Q462 352 492 322" fill="none" stroke="#c8a26b" stroke-width="6" stroke-linecap="round"/>
+      <path d="M428 326 Q462 346 496 326" fill="none" stroke="#a98450" stroke-width="3" stroke-linecap="round"/>
+      <path d="M436 333 Q462 350 488 333" fill="none" stroke="#d9b882" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <rect x="70" y="346" width="450" height="12" rx="4" fill="#c9d6e8" fill-opacity=".28"/>
+    <rect x="70" y="358" width="450" height="6" rx="3" fill="#000000" fill-opacity=".18"/>
+  </g>
+
+  <!-- title block -->
+  <text x="572" y="118" font-size="15" font-weight="600" letter-spacing="3.2" fill="#8fa1c0">CS-3004 · SOFTWARE DESIGN &amp; ANALYSIS</text>
+  <text x="568" y="214" font-size="96" font-weight="800" fill="#eaf1fb" letter-spacing="-1.5">Book<tspan fill="#35cdb9">Nest</tspan></text>
+  <text x="572" y="258" font-size="25" fill="#a9bad6">A library system, designed with GRASP and GoF</text>
+
+  <g font-size="15" fill="#eaf1fb">
+    <g class="chip" style="animation-delay:1.0s"><rect x="572" y="284" width="122" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".2"/><text x="633" y="306" text-anchor="middle">12 use cases</text></g>
+    <g class="chip" style="animation-delay:1.15s"><rect x="704" y="284" width="96" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".2"/><text x="752" y="306" text-anchor="middle">3 roles</text></g>
+    <g class="chip" style="animation-delay:1.3s"><rect x="810" y="284" width="122" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".2"/><text x="871" y="306" text-anchor="middle">530 titles</text></g>
+    <g class="chip" style="animation-delay:1.45s"><rect x="942" y="284" width="108" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".2"/><text x="996" y="306" text-anchor="middle">23 tests</text></g>
+    <g class="chip" style="animation-delay:1.6s"><rect x="1060" y="284" width="148" height="34" rx="17" fill="#35cdb9" fill-opacity=".16" stroke="#35cdb9" stroke-opacity=".6"/><text x="1134" y="306" text-anchor="middle" fill="#7fe0d2">0 crashes*</text></g>
+  </g>
+
+  <!-- terminal line -->
+  <text x="572" y="362" class="mono" font-size="17" fill="#7fe0d2">$ mvnw javafx:run<tspan class="caret">▍</tspan></text>
+  <text x="1208" y="396" font-size="12" fill="#8fa1c0" text-anchor="end">*that the examiner saw</text>
+</svg>
